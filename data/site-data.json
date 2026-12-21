@@ -1,0 +1,23 @@
+{
+  "marqueeEnabled": true,
+  "announcements": [
+    {
+      "id": "1797856663778-v8kpelm",
+      "text": "Go School Everyday By inzaxis",
+      "active": true,
+      "createdAt": "2026-12-21T12:37:43.778Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": "1797856679174-i4db8h8",
+      "title": "fdswdtytt rtyu",
+      "fileName": "3568.pdf",
+      "fileType": "application/pdf",
+      "fileSize": 2129765,
+      "fileUrl": "/uploads/mandatory-disclosure/3568.pdf",
+      "active": true,
+      "createdAt": "2026-12-21T12:37:59.174Z"
+    }
+  ]
+}

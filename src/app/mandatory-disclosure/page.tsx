@@ -1,5 +1,5 @@
-import { FileText } from "lucide-react";
 import { PageBanner } from "@/components/shared/PageBanner";
+import { DisclosureDocumentsTable } from "@/components/disclosure/DisclosureDocumentsTable";
 import { buildPageMetadata } from "@/config/seo";
 import { disclosureContent } from "@/content/disclosure";
 
@@ -40,28 +40,7 @@ export default function MandatoryDisclosurePage() {
             </table>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {disclosureContent.sections.map((section) => (
-              <div
-                key={section.title}
-                className="bg-ivory-50 border border-slate-200 rounded-xl p-7"
-              >
-                <div className="flex items-center gap-2.5 mb-2">
-                  <FileText className="w-5 h-5 text-saffron-600" aria-hidden="true" />
-                  <h2 className="font-serif text-xl font-bold text-navy-900">{section.title}</h2>
-                </div>
-                <p className="text-xs font-medium text-slate-500 mb-4">{section.status}</p>
-                <ul className="space-y-2 text-sm text-slate-700">
-                  {section.items.map((item) => (
-                    <li key={item} className="flex items-center gap-2">
-                      <span className="w-1.5 h-1.5 rounded-full bg-gold-500 shrink-0" />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
+          <DisclosureDocumentsTable />
         </div>
       </section>
     </>

@@ -26,6 +26,7 @@
   "type": "module",
   "dependencies": {
     "lucide-react": "^1.94.0",
+    "mammoth": "^1.13.1",
     "motion": "^15.0.3",
     "next": "15.5.12",
     "react": "19.1.0",
