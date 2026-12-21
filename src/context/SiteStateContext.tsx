@@ -160,8 +160,10 @@ export function SiteStateProvider({ children }: { children: React.ReactNode }) {
   );
 
   const deleteAnnouncement = useCallback(async (id: string) => {
+    setAnnouncements((prev) => prev.filter((item) => item.id !== id));
     const res = await fetch(`/api/announcements/?id=${encodeURIComponent(id)}`, {
       method: "DELETE",
+      cache: "no-store",
     });
     if (res.ok) {
       const data = await res.json();
@@ -236,8 +238,10 @@ export function SiteStateProvider({ children }: { children: React.ReactNode }) {
   );
 
   const deleteDocument = useCallback(async (id: string) => {
+    setDocuments((prev) => prev.filter((doc) => doc.id !== id));
     const res = await fetch(`/api/documents/?id=${encodeURIComponent(id)}`, {
       method: "DELETE",
+      cache: "no-store",
     });
     if (res.ok) {
       const data = await res.json();
